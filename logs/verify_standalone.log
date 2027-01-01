@@ -1,0 +1,20 @@
+[[11,1,6]]_5 standalone verification (pure Python stdlib)
+Field: GF(25)=GF(5)[w]/(w^2-2); labels v=a0+5*a1 denote a0+a1*w
+field: w^2=2, w^5=4w=-w, conjugation x^5 OK
+roundtrip: txt == Magma G == GAP G; Magma D == GAP D; byte-identical G payload OK
+GF25: rank(G)=5, G*G^dagger=0, rank(D)=6, D=exact Hermitian dual OK
+distance: all 462 six-column subsets of D have rank 6 -> d(D)>=6; all 462 five-column subsets of G have rank 5 -> d(C)>=7
+A6(D): 11088 (=462 supports * 24 nonzero GF(25) scalars) OK
+logical witness: weight=6, in D, outside stabilizer C OK
+symplectic: H shape 10x22, rank_F5(H)=10, H_X H_Z^T - H_Z H_X^T = 0 mod 5 OK
+syndrome sweep: weight-1 264/264 nonzero syndrome; weight-2 31680/31680 nonzero syndrome
+logical witness: zero symplectic syndrome OK
+negative controls: broken G orthogonality yields 9 nonzero Gram entries; flipped H_X[0][0] yields 16 nonzero commutator entries OK
+Schur: dim_GF25(C*C)=11 (GRS reference 2k-1=9; non-GRS) OK
+non-equivalent representatives (class members):
+  rep  1: rank_G=5, G*G^dag=0, rank_D=6, d_D=6, d_C=7, A6(D)=11088, dim(C*C)=11, class=[1, 5, 8, 10, 16, 19]
+  rep  2: rank_G=5, G*G^dag=0, rank_D=6, d_D=6, d_C=7, A6(D)=11088, dim(C*C)=11, class=[2, 4, 7, 12, 13, 15, 17]
+  rep  3: rank_G=5, G*G^dag=0, rank_D=6, d_D=6, d_C=7, A6(D)=11088, dim(C*C)=11, class=[3, 6, 9, 11, 14, 18]
+  rep 20: rank_G=5, G*G^dag=0, rank_D=6, d_D=6, d_C=7, A6(D)=11088, dim(C*C)=11, class=[20]
+pairwise monomial non-equivalence: 6/6 pairs verified distinct (complete projective-frame test)
+ALL CHECKS PASSED in 2.45 s

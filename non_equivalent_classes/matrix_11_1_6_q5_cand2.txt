@@ -1,0 +1,14 @@
+# [[11,1,6]]_5 record package: non-equivalent representative candidate 2 (class rep 2).
+# Classical Hermitian self-orthogonal stabilizer generator matrix G (5 x 11 over GF(25)).
+# Field: GF(25) = GF(5)[w] / (w^2 - 2), so w^2 = 2 and w^5 = -w = 4*w mod 5.
+# Irreducible polynomial over GF(5): f(x) = x^2 - 2 (2 is a non-square mod 5).
+# Conjugation (Hermitian dagger): Frobenius x -> x^5; explicitly a0 + a1*w -> a0 - a1*w = a0 + (5-a1)*w mod 5.
+# Labels: integer v in 0..24 denotes a0 + a1*w with a0 = v mod 5 and a1 = floor(v/5), i.e. v = a0 + 5*a1.
+# Numeric payload header: 25 11 5 6  (field size q=25, length n=11, dim C=k_G=5, dim D=k_D=6).
+# G (5 rows x 11 columns), row i uses label a0 + 5*a1:
+25 11 5 6
+16 16 9 9 2 2 1 1 18 18 9
+21 21 9 9 15 15 6 6 14 14 4
+11 11 3 3 10 10 1 1 4 4 14
+9 21 21 9 2 3 15 10 13 17 0
+19 11 4 1 17 13 1 4 21 9 0

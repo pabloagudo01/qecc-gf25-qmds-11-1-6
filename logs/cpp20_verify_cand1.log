@@ -1,0 +1,30 @@
+# C++20 full Brouwer-Zimmermann verifier log for [[11,1,6]]_5 candidate 1
+# Verifier: verify_quantum_batch (C++20, full BZ without early abort)
+# Input: numeric payload of matrix_11_1_6_q5.txt (comments stripped)
+processed=1 passed=1
+id=q5_11_1_cand1
+mode=hermitian
+q_local=5
+q_field=25
+n=11
+r=5
+k_quantum=1
+d_target=6
+status=CERTIFIED
+rank_ok=True
+self_orthogonal=True
+d_dual_exact=6
+d_C_exact=7
+d_quantum_exact=6
+pure=True
+witness_outside_C=True
+witness_dual_weight=6
+witness_C_weight=7
+words_dual=294048
+words_C=155880
+t_early=0.003205584
+t_fullD=0.003175333
+t_fullC=0.00191725
+t_total=0.008305792
+class=AT_TARGET
+# file path omitted; input is the numeric payload of matrix_11_1_6_q5.txt
